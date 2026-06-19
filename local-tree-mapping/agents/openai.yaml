@@ -1,0 +1,4 @@
+interface:
+  display_name: "Local Tree Mapping"
+  short_description: "Map local directories to app tree UIs."
+  default_prompt: "Use $local-tree-mapping to design a local-directory-backed tree UI with scan, CRUD, refresh, and active file mapping."
